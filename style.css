@@ -1,0 +1,92 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f9fafb;
+  margin: 0;
+  padding: 40px;
+}
+
+.tracker-container {
+  max-width: 650px;
+  margin: auto;
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 18px;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #1f2937;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 30px;
+  border-left: 3px solid #e5e7eb;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-item .dot {
+  position: absolute;
+  left: -12px;
+  top: 5px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 3px #e5e7eb;
+  background: #d1d5db;
+}
+
+.timeline-item.done .dot {
+  background: #22c55e; /* Green */
+  box-shadow: 0 0 0 3px #22c55e44;
+}
+
+.timeline-item.in-progress .dot {
+  background: #facc15; /* Yellow */
+  box-shadow: 0 0 0 3px #facc1544;
+}
+
+.timeline-item .content {
+  margin-left: 25px;
+}
+
+.timeline-item h3 {
+  margin: 0 0 6px;
+  color: #111827;
+  font-size: 1.05rem;
+}
+
+.timeline-item p {
+  margin: 3px 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.timeline-item .note {
+  font-style: italic;
+  color: #6b7280;
+}
+
+/* Optional: smooth line animation like Amazon */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -1.5px;
+  width: 3px;
+  height: 100%;
+  background: linear-gradient(to bottom, #22c55e 0%, #facc15 60%, #d1d5db 100%);
+  z-index: -1;
+  transition: all 0.5s ease-in-out;
+}
